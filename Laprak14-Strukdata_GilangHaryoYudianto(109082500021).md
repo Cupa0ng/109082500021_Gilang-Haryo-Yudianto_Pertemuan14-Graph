@@ -1,4 +1,4 @@
-# <h1 align="center">Modul 13 MULTI LINKED LIST</h1>
+# <h1 align="center">Modul 14 Graph</h1>
 <p align="center">Gilang Haryo Yudianto- 109082500021</p>
 
 ### A. Pengenalan Dasar Graph
